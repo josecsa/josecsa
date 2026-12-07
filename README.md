@@ -1,11 +1,10 @@
-### Hi, I'm José 👋
+### José Sá
 
 I build AI systems for the enterprise: AI agents, RAG assistants and workflow automations, end
-to end, as an AI Engineer at Symplifyr. Before AI I worked on hardware (STM32 firmware, PCBs and
-laser control), and I'm completing an MSc in Autonomous Systems at ISEP, focused on computer
+to end, as an AI Engineer at Symplifyr. Before AI I worked on embedded hardware, and I'm completing an MSc in Autonomous Systems at ISEP, focused on computer
 vision and hyperspectral imaging.
 
-**Stack:** Python · FastAPI · LLMs · RAG · AI agents · PostgreSQL · PyTorch · OpenCV · ROS
+**Stack:** Python · FastAPI · LLMs · RAG · AI agents · PostgreSQL · PyTorch · scikit-learn
 
 ### Projects
 
